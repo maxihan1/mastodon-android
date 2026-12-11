@@ -39,7 +39,19 @@ public class ProfileEditTabSettingsFragment extends BaseSettingsFragment<Void>{
 			mediaTabItem.dividerAfter=true;
 		mediaTabRepliesItem.dividerAfter=true;
 		data.add(featuredTabItem=new CheckableListItem<>(R.string.edit_profile_show_featured_tab, R.string.edit_profile_show_featured_tab_description, CheckableListItem.Style.SWITCH, toggles[2], this::onFeaturedClick));
-		mediaTabItem.checkedChangeListener=this::setIncludeRepliesItemVisible;
+		mediaTabItem.checkedChangeListener=checked->{
+			mediaTabItem.checked=checked;
+			setIncludeRepliesItemVisible(checked);
+			saveToServer();
+		};
+		mediaTabRepliesItem.checkedChangeListener=checked->{
+			mediaTabRepliesItem.checked=checked;
+			saveToServer();
+		};
+		featuredTabItem.checkedChangeListener=checked->{
+			featuredTabItem.checked=checked;
+			saveToServer();
+		};
 		dataLoaded();
 	}
 
