@@ -276,6 +276,20 @@ public class SplashFragment extends AppKitFragment{
 	}
 
 	private void loadAndChooseDefaultServer(){
+		// Android 10+ denies clipboard access until the app's window has focus
+		if(!getActivity().hasWindowFocus()){
+			contentView.getViewTreeObserver().addOnWindowFocusChangeListener(new ViewTreeObserver.OnWindowFocusChangeListener(){
+				@Override
+				public void onWindowFocusChanged(boolean hasFocus){
+					if(!hasFocus)
+						return;
+					contentView.getViewTreeObserver().removeOnWindowFocusChangeListener(this);
+					if(getActivity()!=null)
+						loadAndChooseDefaultServer();
+				}
+			});
+			return;
+		}
 		ClipData clipData=getActivity().getSystemService(ClipboardManager.class).getPrimaryClip();
 		if(clipData!=null && clipData.getItemCount()>0){
 			String clipText=clipData.getItemAt(0).coerceToText(getActivity()).toString();
