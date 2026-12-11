@@ -623,7 +623,7 @@
 	<string name="block_user_confirm_title">사용자를 차단할까요?</string>
 	<string name="user_can_see_blocked">해당 사용자는 자신이 차단 당했다는 사실을 확인할 수 있습니다.</string>
 	<string name="user_cant_see_each_other_posts">해당 사용자는 당신가 작성한 게시물을 볼 수 없고 당신도 해당 사용자가 작성한 게시물을 보지 않게 됩니다.</string>
-	<string name="user_cant_mention_or_follow_you">해당 사용자는 당신를 멘션하거나 팔로우 할 수 없습니다.</string>
+	<string name="user_cant_mention_or_follow_you">해당 사용자는 당신을 멘션하거나 팔로우 할 수 없습니다.</string>
 	<string name="unblocked_user_x">%s 차단 해제</string>
 	<string name="block_domain_confirm_title">도메인을 차단할까요?</string>
 	<string name="do_block_server">서버 차단</string>
