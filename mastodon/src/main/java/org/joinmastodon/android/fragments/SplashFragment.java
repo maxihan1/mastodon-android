@@ -113,8 +113,23 @@ public class SplashFragment extends AppKitFragment{
 				});
 			}
 		});
-		if(!loadedDefaultServer && !loadingDefaultServer)
-			loadAndChooseDefaultServer();
+		if(!loadedDefaultServer && !loadingDefaultServer){
+			// Android 10+ only lets the focused app read the clipboard, so wait for window focus before reading it
+			if(getActivity().hasWindowFocus()){
+				loadAndChooseDefaultServer();
+			}else{
+				contentView.getViewTreeObserver().addOnWindowFocusChangeListener(new ViewTreeObserver.OnWindowFocusChangeListener(){
+					@Override
+					public void onWindowFocusChanged(boolean hasFocus){
+						if(!hasFocus)
+							return;
+						contentView.getViewTreeObserver().removeOnWindowFocusChangeListener(this);
+						if(getActivity()!=null && !loadedDefaultServer && !loadingDefaultServer)
+							loadAndChooseDefaultServer();
+					}
+				});
+			}
+		}
 
 		return contentView;
 	}
