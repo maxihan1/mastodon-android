@@ -76,7 +76,7 @@
 	<string name="action_vote">투표</string>
 	<string name="confirm">확정</string>
 	<string name="delete">삭제</string>
-	<string name="confirm_delete_title">게시물삭제</string>
+	<string name="confirm_delete_title">게시물 삭제</string>
 	<string name="confirm_delete">정말로 이 게시물을 삭제하시겠습니까?</string>
 	<string name="deleting">삭제 중…</string>
 	<string name="notification_channel_audio_player">오디오 재생</string>
