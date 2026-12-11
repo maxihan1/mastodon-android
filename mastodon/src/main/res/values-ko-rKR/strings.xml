@@ -34,6 +34,7 @@
 	<string name="report_user">%s 신고</string>
 	<string name="block_domain">%s 차단</string>
 	<string name="unblock_domain">%s 차단 해제</string>
+	<string name="unblock">차단 해제</string>
 	<plurals name="x_posts">
 		<item quantity="other">게시물 %,d개</item>
 	</plurals>
