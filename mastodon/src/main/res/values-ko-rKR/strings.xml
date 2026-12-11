@@ -814,7 +814,7 @@
 	<string name="compose_visibility_title">공개 범위 및 상호작용</string>
 	<!-- %s is current user's full username, e.g. @example@mastodon.social -->
 	<string name="compose_visibility">공개 범위</string>
-	<string name="compose_quote_policy">공개 범위</string>
+	<string name="compose_quote_policy">인용 가능한 사용자</string>
 	<string name="quote_policy_public">모든 사용자</string>
 	<string name="quote_policy_followers">팔로워만</string>
 	<string name="quote_policy_nobody">본인만</string>
