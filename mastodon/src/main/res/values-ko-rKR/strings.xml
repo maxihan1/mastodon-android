@@ -447,10 +447,10 @@
 	<plurals name="alt_text_reminder_x_attachments">
 		<item quantity="other">이미지 %s개에 대체 텍스트를 입력하지 않았습니다.그대로 포스트 하시겠습니까?</item>
 	</plurals>
-	<string name="count_one">1개</string>
-	<string name="count_two">2개</string>
+	<string name="count_one">1</string>
+	<string name="count_two">2</string>
 	<string name="count_three">3</string>
-	<string name="count_four">4개</string>
+	<string name="count_four">4</string>
 	<string name="alt_text_reminder_post_anyway">게시</string>
 	<!-- %s is the username -->
 	<string name="unfollow_confirmation">%s 님을 언팔로우 할까요?</string>
